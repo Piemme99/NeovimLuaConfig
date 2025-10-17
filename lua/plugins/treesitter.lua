@@ -8,7 +8,7 @@ return
 		local config = require("nvim-treesitter.configs") 
 
 		config.setup({
-			ensure_installed = {"lua", "javascript", "java", "go"},
+      auto_install = true,
 			highlight = true
 		})
 	end
