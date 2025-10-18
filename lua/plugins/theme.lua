@@ -1,0 +1,1 @@
+/home/piemme/.config/omarchy/current/theme/neovim.lua
